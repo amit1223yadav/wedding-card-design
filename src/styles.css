@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom styles */
+body { @apply bg-gray-100; }
+.card-canvas { width: 520px; height: 720px; }
